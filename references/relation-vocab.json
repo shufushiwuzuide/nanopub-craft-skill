@@ -1,0 +1,48 @@
+{
+  "version": "1.0",
+  "description": "Controlled relation vocabulary for scientific assertions extracted from papers. Each nanopublication's assertion.relation must be one of these ids (or explicitly 'custom' with a note).",
+  "relations": {
+    "causal": {
+      "causes": "X is a cause of Y (stated causal claim)",
+      "increases": "X raises the value/level of Y",
+      "decreases": "X lowers the value/level of Y",
+      "inhibits": "X suppresses Y",
+      "promotes": "X promotes/facilitates Y",
+      "prevents": "X prevents Y"
+    },
+    "correlational": {
+      "correlates_with": "X and Y co-vary (direction unspecified)",
+      "positively_correlated": "X and Y rise/fall together",
+      "negatively_correlated": "X rises as Y falls",
+      "associated_with": "X and Y co-occur, causation not claimed",
+      "predicts": "X predicts Y (statistical model)"
+    },
+    "comparative": {
+      "greater_than": "X is greater/higher than Y",
+      "less_than": "X is less/lower than Y",
+      "differs_from": "X and Y differ (direction unspecified)",
+      "no_difference": "no statistically significant difference between X and Y"
+    },
+    "quantitative": {
+      "has_value": "X has a measured value",
+      "peaks_at": "X reaches a maximum at a given value/condition",
+      "ranges_from": "X spans a stated range",
+      "equals": "X equals a stated quantity"
+    },
+    "definitional": {
+      "is_a": "X is a kind/instance of Y",
+      "has_property": "X has a stated property",
+      "consists_of": "X is composed of Y"
+    },
+    "methodological": {
+      "measured_by": "X is measured using Y",
+      "evaluated_with": "X is evaluated with method/dataset Y",
+      "compared_with": "X is compared against baseline Y"
+    },
+    "negative": {
+      "no_effect": "X shows no effect on Y",
+      "not_detected": "X was not detected",
+      "not_associated": "no association found between X and Y"
+    }
+  }
+}
