@@ -1,0 +1,186 @@
+{
+  "paper_id": "synthetic-catalyst-example",
+  "nanopublications": [
+    {
+      "id": "np-0001",
+      "assertion": {
+        "subject": "catalyst X yield",
+        "relation": "peaks_at",
+        "object": "72.4% at 60 °C",
+        "conditions": "single catalyst batch, one atmosphere",
+        "claim_text": "Catalyst X yield peaked at 72.4% at 60 °C."
+      },
+      "evidence": {
+        "quote": "reaching 72.4%",
+        "section": "3. Results",
+        "page": 1,
+        "paragraph": 0,
+        "directness": "direct"
+      },
+      "provenance": {
+        "paper_title": "Effect of reaction temperature on the yield of catalyst X",
+        "authors": "A. Example, B. Demo",
+        "year": 2026,
+        "venue": "Journal of Synthetic Examples",
+        "doi": null,
+        "version": null,
+        "source_file": "sample-paper.md",
+        "sha256": null
+      },
+      "metadata": {
+        "confidence": "stated",
+        "confidence_basis": "quote is a verbatim statement in Results"
+      }
+    },
+    {
+      "id": "np-0002",
+      "assertion": {
+        "subject": "catalyst X yield",
+        "relation": "has_value",
+        "object": "55.0% at 80 °C (SD 1.8 percentage points)",
+        "conditions": "five replicates",
+        "claim_text": "At 80 °C the mean yield was 55.0% with SD 1.8 percentage points."
+      },
+      "evidence": {
+        "quote": "at 80 °C the mean was 55.0% with a standard deviation of 1.8 percentage points across the five replicates",
+        "section": "3. Results",
+        "page": 1,
+        "directness": "direct"
+      },
+      "provenance": {
+        "paper_title": "Effect of reaction temperature on the yield of catalyst X",
+        "authors": "A. Example, B. Demo",
+        "year": 2026,
+        "venue": "Journal of Synthetic Examples",
+        "doi": null,
+        "version": null,
+        "source_file": "sample-paper.md",
+        "sha256": null
+      },
+      "metadata": {
+        "confidence": "stated",
+        "confidence_basis": "verbatim Results sentence with mean and SD"
+      }
+    },
+    {
+      "id": "np-0003",
+      "assertion": {
+        "subject": "temperature",
+        "relation": "increases",
+        "object": "catalyst X yield",
+        "conditions": "from 20 °C to 60 °C",
+        "claim_text": "Increasing temperature from 20 °C to 60 °C raised catalyst X yield monotonically."
+      },
+      "evidence": {
+        "quote": "Yield rose monotonically from 20 °C to 60 °C",
+        "section": "3. Results",
+        "page": 1,
+        "directness": "direct"
+      },
+      "provenance": {
+        "paper_title": "Effect of reaction temperature on the yield of catalyst X",
+        "authors": "A. Example, B. Demo",
+        "year": 2026,
+        "venue": "Journal of Synthetic Examples",
+        "doi": null,
+        "version": null,
+        "source_file": "sample-paper.md",
+        "sha256": null
+      },
+      "metadata": {
+        "confidence": "stated",
+        "confidence_basis": "verbatim directional claim in Results"
+      }
+    },
+    {
+      "id": "np-0004",
+      "assertion": {
+        "subject": "yield decline above 65 °C",
+        "relation": "associated_with",
+        "object": "thermal deactivation of the active sites",
+        "conditions": "surface area not measured directly",
+        "claim_text": "The yield decline above 65 °C is consistent with thermal deactivation of the active sites."
+      },
+      "evidence": {
+        "quote": "The decline above 65 °C is consistent with thermal deactivation of the active sites",
+        "section": "Abstract",
+        "page": 1,
+        "directness": "direct"
+      },
+      "provenance": {
+        "paper_title": "Effect of reaction temperature on the yield of catalyst X",
+        "authors": "A. Example, B. Demo",
+        "year": 2026,
+        "venue": "Journal of Synthetic Examples",
+        "doi": null,
+        "version": null,
+        "source_file": "sample-paper.md",
+        "sha256": null
+      },
+      "metadata": {
+        "confidence": "stated",
+        "confidence_basis": "verbatim interpretation; 'consistent with' -> associated_with, not a causal claim"
+      }
+    },
+    {
+      "id": "np-0005",
+      "assertion": {
+        "subject": "catalyst X yield",
+        "relation": "measured_by",
+        "object": "fixed-bed reactor at 10 °C intervals from 20 °C to 80 °C",
+        "conditions": "one atmosphere",
+        "claim_text": "Catalyst X yield was measured in a fixed-bed reactor at 10 °C intervals from 20 °C to 80 °C."
+      },
+      "evidence": {
+        "quote": "measured yield in a fixed-bed reactor at 10 °C intervals from 20 °C to 80 °C",
+        "section": "2. Methods",
+        "page": 1,
+        "directness": "direct"
+      },
+      "provenance": {
+        "paper_title": "Effect of reaction temperature on the yield of catalyst X",
+        "authors": "A. Example, B. Demo",
+        "year": 2026,
+        "venue": "Journal of Synthetic Examples",
+        "doi": null,
+        "version": null,
+        "source_file": "sample-paper.md",
+        "sha256": null
+      },
+      "metadata": {
+        "confidence": "stated",
+        "confidence_basis": "verbatim Methods description"
+      }
+    },
+    {
+      "id": "np-0006",
+      "assertion": {
+        "subject": "catalyst X optimal temperature (60 °C)",
+        "relation": "custom",
+        "object": "may differ under pressure or other batches",
+        "conditions": "single catalyst batch, one atmosphere",
+        "claim_text": "The 60 °C optimum may not generalise to other pressures or catalyst batches."
+      },
+      "evidence": {
+        "quote": "results may differ under pressure or for other batches",
+        "section": "5. Limitations",
+        "page": 1,
+        "directness": "inferred"
+      },
+      "provenance": {
+        "paper_title": "Effect of reaction temperature on the yield of catalyst X",
+        "authors": "A. Example, B. Demo",
+        "year": 2026,
+        "venue": "Journal of Synthetic Examples",
+        "doi": null,
+        "version": null,
+        "source_file": "sample-paper.md",
+        "sha256": null
+      },
+      "metadata": {
+        "confidence": "inferred",
+        "confidence_basis": "quote states results 'may differ'; the non-generalisation of the 60 °C optimum is an inference from a single-batch limitation (custom relation, generalisation_scope)"
+      }
+    }
+  ]
+}
